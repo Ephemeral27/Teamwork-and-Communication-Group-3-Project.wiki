@@ -1,6 +1,6 @@
 # Design 
 ## User Stories & Acceptance 
-<Short paragraph: This section covers the user stories we collected, and the acceptance criteria for the project>
+Short paragraph: This section covers the user stories we collected, and the acceptance criteria for the project
 
 ## EPIC: Our goal is to help students break down and organize their work to create an efficient schedule to allow them to complete their work without stress or missing important deadlines, while maintaining a work-life balance.
 
@@ -14,7 +14,7 @@ _Source: [repo version at this commit](<https://github.com/Ephemeral27/Teamwork-
 
 - <Given the program prompt, when the users enter tasks into the database, then organize tasks by availability.>
 
-- <Given the program prompt, when the user requests to view the schedule, then print the schedule.
+- <Given the program prompt, when the user requests to view the schedule, then print the schedule.>
 
 “Example: Given I open the timer, When I press Start, Then a 25-minute countdown begins.”> --> 
 _Source: [repo version at this commit](<https://github.com/Ephemeral27/Teamwork-and-Communication-Group-3-Project/blob/dc531e16ea46e2804f6c8d6ae8739c7d8cbee577/README.md)>)_
