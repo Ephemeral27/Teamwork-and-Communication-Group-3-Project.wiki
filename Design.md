@@ -42,7 +42,5 @@ Assume that the user is inputting the tasks in advance on Sunday.
 
 
 ## Risks & Constraints 
--Constraints: Need to have access to internet. 
-              Access to some sort of device to run the program. 
-              They have to have time to plan ahead(planning from Sunday).
+-Constraints: Need to have access to internet. Access to some sort of device to run the program. They have to have time to plan ahead(planning from Sunday).
 
