@@ -7,7 +7,7 @@
 - <As a student with extracurriculars, I want to be able to plan my school work schedule around my extracurriculars so that I can stay on top of my work and still be able to do my extracurriculars.>
 
 - <As a student with fewer but more labour-intensive assignments, I want to be able to divide an assignment into multiple parts and do it over a few days, so that I don’t cram the assignment in last minute>
-_Source: [repo version at this commit](<https://github.com/Ephemeral27/Teamwork-and-Communication-Group-3-Project/blob/dc531e16ea46e2804f6c8d6ae8739c7d8cbee577/README.md)>)_
+_Source: [repo version at this commit](<https://github.com/Ephemeral27/Teamwork-and-Communication-Group-3-Project/blob/main/docs/design/user-stories.md>)_
 
 
 ## Acceptance Criteria (Given/When/Then)
