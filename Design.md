@@ -22,7 +22,7 @@ Short paragraph: This section covers the user stories we collected, and the acce
 - Approach: Agile Scrum
  
 - Explain: 
-- Allows us to adjust our workload/ it's not fixed. 
+   - Allows us to adjust our workload/ it's not fixed. 
 - We can go back to review work/ fix errors. 
 - Allows for revisions/ testing 
 - Preferred Technologies/ Tools: 
