@@ -14,6 +14,7 @@ Short paragraph: This section covers the user stories we collected, and the acce
 
 - Given the program prompt, when the users enter tasks into the database, then organize tasks by availability.
 - Given the program prompt, when the user requests to view the schedule, then print the schedule.
+
 “Example: Given I open the timer, When I press Start, Then a 25-minute countdown begins.”
 
 
